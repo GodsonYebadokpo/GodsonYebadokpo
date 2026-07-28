@@ -12,6 +12,15 @@ Back NestJS, front Angular embarqué via Capacitor, CI/CD GitHub Actions.
 Je me forme en parallèle à Kubernetes et à l'observabilité (Prometheus, Grafana),
 ainsi qu'à l'intégration de modèles d'IA dans des applications web.
 
+## IA et outillage de développement
+
+J'intègre Claude Code dans mon workflow quotidien : je conçois des skills et des
+agents pour automatiser la revue de code, la génération de tests et l'application
+des conventions d'équipe sur des projets Spring Boot, NestJS et Angular.
+
+J'accompagne d'autres développeurs dans cette adoption — mise en place, conception
+de skills adaptés à leur base de code, bonnes pratiques.
+
 ## Stack
 
 **Back** Java · Spring Boot · NestJS
